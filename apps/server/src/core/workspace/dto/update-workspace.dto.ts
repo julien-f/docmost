@@ -7,6 +7,7 @@ import {
   IsInt,
   IsOptional,
   IsString,
+  Max,
   Min,
 } from 'class-validator';
 import { SUPPORTED_LOCALES } from '../workspace.constants';
@@ -68,6 +69,8 @@ export class UpdateWorkspaceDto extends PartialType(CreateWorkspaceDto) {
   @IsOptional()
   @IsInt()
   @Min(1)
+  // 100 years; keeps the value within the integer column
+  @Max(36500)
   trashRetentionDays: number;
 
   @IsOptional()

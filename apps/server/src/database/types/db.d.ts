@@ -547,8 +547,8 @@ export interface WorkspaceInvitations {
 }
 
 export interface Workspaces {
-  auditRetentionDays: Generated<number>;
-  trashRetentionDays: Generated<number>;
+  auditRetentionDays: number | null;
+  trashRetentionDays: number | null;
   billingEmail: string | null;
   createdAt: Generated<Timestamp>;
   customDomain: string | null;
